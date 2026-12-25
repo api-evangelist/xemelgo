@@ -64,5 +64,126 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Xemelgo is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+Xemelgo, Inc. (Bellevue, Washington) makes cloud-based RFID software for operations, giving manufacturing, supply chain, healthcare/life sciences and retail teams real-time visibility into work-in-process, inventory, assets, shipments and package delivery. The platform offers open APIs (a GraphQL API with REST authentication), webhooks and event-based messaging, ERP/MRP/WMS connectors, a Power BI connector and an Edge Service API, and partners with AWS, Impinj and Zebra.
+
+**Areas:** Company · RFID · Supply Chain · Manufacturing · Inventory Management · Asset Tracking · IoT · GraphQL · Webhooks
+
+## Xemelgo on APIs.io
+
+Everything profiled for Xemelgo is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/xemelgo/](https://apis.io/providers/xemelgo/)** — or go straight to one of the APIs or properties below.
+
+### APIs (7)
+
+- [Xemelgo GraphQL API](https://apis.io/apis/xemelgo/xemelgo-graphql-api/) — GraphQL API (AWS AppSync) for querying and mutating Xemelgo assets, inventory, containers, locations, packages, transfer orders, work orders and webhook…
+- [Xemelgo Edge Service API](https://apis.io/apis/xemelgo/xemelgo-edge-service-api/) — REST API that manages the fixed RFID readers connected to Xemelgo: whether a reader is online, whether it is reading tags, and how it reads them (device…
+- [Xemelgo Power BI Connector](https://apis.io/apis/xemelgo/xemelgo-power-bi-connector/) — Documented M Query connectors that pull Xemelgo assets, containers, inventory, locations, transfer orders and work orders into Power BI using its built-in…
+- [Xemelgo Asset API](https://apis.io/apis/xemelgo/xemelgo-asset-api/) — The Asset API from Xemelgo, for asset.
+- [Xemelgo Inventory API](https://apis.io/apis/xemelgo/xemelgo-inventory-api/) — The Inventory API from Xemelgo, for inventory.
+- [Xemelgo Package API](https://apis.io/apis/xemelgo/xemelgo-package-api/) — The Package API from Xemelgo, for package.
+- [Xemelgo Workorder API](https://apis.io/apis/xemelgo/xemelgo-workorder-api/) — The workorder API from Xemelgo, for workorder.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Xemelgo Webhooks](https://apis.io/asyncapis/xemelgo/xemelgo-webhooks/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Xemelgo Webhooks Overlay](https://apis.io/overlays/xemelgo/xemelgo-webhooks-overlay/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Xemelgo Authentication](https://apis.io/security/xemelgo/xemelgo-authentication/)
+- [Xemelgo Domain Security](https://apis.io/security/xemelgo/xemelgo-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Xemelgo Plans Pricing](https://apis.io/plans/xemelgo/xemelgo-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Xemelgo Rate Limits](https://apis.io/rate-limits/xemelgo/xemelgo-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://xemelgo.com/)
+- [Documentation](https://docs.xemelgo.com/api/)
+- [API reference](https://docs.xemelgo.com/api/graphql/Assets)
+- [Blog](https://blog.xemelgo.com/)
+- [Privacy policy](https://xemelgo.com/privacy-policy)
+- [GitHub](https://github.com/xemelgo)
+
+## API Evangelist rating
+
+**Kin Score 32.7** — thin · rubric 0.30.0 · scored 2026-12-25
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 49.9 |
+| Contract governance | 16.4 |
+| Operational transparency | 19.0 |
+| Developer ergonomics | 42.1 |
+| Access clarity | 8.5 |
+
+**Agent readiness 30.4** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/xemelgo/](https://apis.io/providers/xemelgo/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Xemelgo: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/xemelgo/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
